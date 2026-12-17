@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema Help Desk Data Center para el control de incidentes tecnológicos.">
+  <title>Inicio | Help Desk Data Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Help Desk Data Center</h1>
+      <p>Sistema de Gestión de Incidentes Tecnológicos</p>
+    </div>
+  </header>
+
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="container nav-links">
+      <a class="active" href="index.html">Inicio</a>
+      <a href="reportar.html">Reportar Incidente</a>
+      <a href="tickets.html">Tickets</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card welcome">
+      <h2>Bienvenido al Sistema</h2>
+      <p>Sistema destinado al registro, seguimiento y control de incidentes tecnológicos del Data Center institucional.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Resumen General</h2>
+      <div class="stats-grid">
+        <article class="card stat-card">
+          <span class="stat-label">🟡 Tickets Abiertos</span>
+          <strong>15</strong>
+        </article>
+        <article class="card stat-card">
+          <span class="stat-label">🟢 Tickets Resueltos</span>
+          <strong>42</strong>
+        </article>
+        <article class="card stat-card">
+          <span class="stat-label">🔴 Incidentes Críticos</span>
+          <strong>3</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Categorías de Incidentes</h2>
+      <div class="category-grid">
+        <article class="card category-card">
+          <h3>💻 Hardware</h3>
+          <p>Fallos físicos en servidores, discos duros, memorias y demás componentes tecnológicos.</p>
+        </article>
+        <article class="card category-card">
+          <h3>🌐 Red</h3>
+          <p>Problemas de conectividad, direccionamiento IP y acceso a los servicios institucionales.</p>
+        </article>
+        <article class="card category-card">
+          <h3>⚙️ Software</h3>
+          <p>Errores relacionados con sistemas operativos, aplicaciones y plataformas institucionales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section card quick-actions">
+      <h2>Acciones Rápidas</h2>
+      <p>Registre un nuevo incidente o consulte el estado de los tickets.</p>
+      <div class="button-row">
+        <a class="btn btn-primary" href="reportar.html">Reportar incidente</a>
+        <a class="btn btn-secondary" href="tickets.html">Consultar tickets</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Help Desk Data Center · Sistema de Gestión de Incidentes Tecnológicos</p>
+  </footer>
+</body>
+</html>
