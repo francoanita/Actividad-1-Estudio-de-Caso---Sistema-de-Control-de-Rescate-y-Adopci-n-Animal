@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UI Kit reutilizable para un sistema de rescate y adopción animal.">
+  <title>Patitas | Design System - Actividad 5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container header-content">
+      <div>
+        <p class="eyebrow">Sistema de control de rescates y adopciones</p>
+        <h1>Patitas · Design System</h1>
+        <p class="header-description">Biblioteca de componentes visuales reutilizables (UI Kit)</p>
+      </div>
+      <span class="header-mark" aria-label="Patitas">P</span>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Navegación principal">
+    <div class="container nav-content">
+      <a href="#inicio">Inicio</a>
+      <a href="#botones">Botones</a>
+      <a href="#formularios">Formularios</a>
+      <a href="#tarjetas">Tarjetas</a>
+      <a href="#badges">Badges</a>
+      <a href="#guia">Colores</a>
+    </div>
+  </nav>
+
+  <main class="container page-content">
+    <section class="intro-panel">
+      <span class="intro-tag">Actividad #5 · Unidad 3</span>
+      <h2>Una interfaz clara para ayudar a quienes más lo necesitan</h2>
+      <p>Este Design System reúne componentes visuales que pueden reutilizarse en las distintas pantallas de una plataforma de rescate y adopción animal. Está construido con HTML5 y CSS3 puro, sin frameworks externos, y aplica variables, selectores, pseudoclases, modelo de cajas y diseño adaptable.</p>
+    </section>
+
+    <section class="component-section" id="botones">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div><h2>Botones</h2><p>Acciones reutilizables con estados hover y focus.</p></div>
+      </div>
+      <div class="demo-panel">
+        <button class="btn btn-primary" type="button">Registrar rescate</button>
+        <button class="btn btn-secondary" type="button">Ver información</button>
+        <button class="btn btn-danger" type="button">Eliminar registro</button>
+      </div>
+      <p class="helper-text">Pruebe colocando el cursor sobre los botones o navegando con la tecla Tab para observar sus estados de interacción.</p>
+    </section>
+
+    <section class="component-section" id="formularios">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <div><h2>Formularios</h2><p>Campos de texto y listas desplegables con etiquetas asociadas.</p></div>
+      </div>
+      <form class="form-card" action="#" method="get">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="animal">Nombre del animal</label>
+            <input id="animal" name="animal" type="text" placeholder="Ej. Luna" required>
+          </div>
+          <div class="form-group">
+            <label for="especie">Especie</label>
+            <select id="especie" name="especie" required>
+              <option value="">Seleccione una especie</option>
+              <option>Perro</option>
+              <option>Gato</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="prioridad">Prioridad del rescate</label>
+            <select id="prioridad" name="prioridad" required>
+              <option value="">Seleccione la prioridad</option>
+              <option>Alta</option>
+              <option>Media</option>
+              <option>Baja</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="estado">Estado del caso</label>
+            <select id="estado" name="estado">
+              <option>En evaluación</option>
+              <option>En recuperación</option>
+              <option>Disponible para adopción</option>
+              <option>Adoptado</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="descripcion">Descripción del caso</label>
+            <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describa brevemente la situación del animal..."></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Guardar registro</button>
+          <button class="btn btn-light" type="reset">Limpiar campos</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="component-section" id="tarjetas">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <div><h2>Tarjetas (Cards)</h2><p>Contenedores con sombra y bordes redondeados para mostrar animales.</p></div>
+      </div>
+      <div class="card-grid">
+        <article class="animal-card">
+          <div class="animal-visual dog-visual" aria-hidden="true"><span>🐶</span></div>
+          <div class="animal-content">
+            <div class="ticket-top"><span class="ticket-code">RESCATE #001</span><span class="badge badge-high">Prioridad alta</span></div>
+            <h3>Max</h3>
+            <p class="animal-description">Perro · Adulto · Encontrado en situación de abandono. Requiere valoración y atención prioritaria.</p>
+            <div class="card-footer"><span class="badge badge-warning">En evaluación</span><button class="btn btn-small btn-primary" type="button">Ver caso</button></div>
+          </div>
+        </article>
+        <article class="animal-card">
+          <div class="animal-visual cat-visual" aria-hidden="true"><span>🐱</span></div>
+          <div class="animal-content">
+            <div class="ticket-top"><span class="ticket-code">RESCATE #002</span><span class="badge badge-medium">Prioridad media</span></div>
+            <h3>Michi</h3>
+            <p class="animal-description">Gato · Joven · Se encuentra en recuperación y pronto estará listo para iniciar su proceso de adopción.</p>
+            <div class="card-footer"><span class="badge badge-success">En recuperación</span><button class="btn btn-small btn-primary" type="button">Ver caso</button></div>
+          </div>
+        </article>
+        <article class="animal-card">
+          <div class="animal-visual puppy-visual" aria-hidden="true"><span>🐕</span></div>
+          <div class="animal-content">
+            <div class="ticket-top"><span class="ticket-code">ADOPCIÓN #003</span><span class="badge badge-low">Prioridad baja</span></div>
+            <h3>Rocky</h3>
+            <p class="animal-description">Perro · Joven · Cuenta con valoración favorable y está disponible para encontrar un hogar responsable.</p>
+            <div class="card-footer"><span class="badge badge-info">Disponible</span><button class="btn btn-small btn-primary" type="button">Ver perfil</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="component-section" id="badges">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <div><h2>Badges y alertas</h2><p>Etiquetas de prioridad y mensajes de estado del sistema.</p></div>
+      </div>
+      <div class="demo-panel badge-list">
+        <span class="badge badge-high">Alta</span>
+        <span class="badge badge-medium">Media</span>
+        <span class="badge badge-low">Baja</span>
+        <span class="badge badge-success">Adoptado</span>
+        <span class="badge badge-warning">En evaluación</span>
+        <span class="badge badge-info">Disponible</span>
+      </div>
+      <div class="alert alert-success" role="status"><strong>Éxito:</strong> El registro del animal se guardó correctamente.</div>
+      <div class="alert alert-warning" role="status"><strong>Atención:</strong> El caso necesita una revisión antes de continuar.</div>
+      <div class="alert alert-error" role="alert"><strong>Error:</strong> No fue posible completar la operación. Intente nuevamente.</div>
+    </section>
+
+    <section class="component-section" id="guia">
+      <div class="section-heading">
+        <span class="section-number">05</span>
+        <div><h2>Variables y paleta de colores</h2><p>Colores centralizados en :root para mantener consistencia visual.</p></div>
+      </div>
+      <div class="color-grid">
+        <div class="color-item"><span class="color-swatch swatch-primary"></span><strong>Primario</strong><code>#245B45</code></div>
+        <div class="color-item"><span class="color-swatch swatch-secondary"></span><strong>Secundario</strong><code>#D98B45</code></div>
+        <div class="color-item"><span class="color-swatch swatch-success"></span><strong>Éxito</strong><code>#27845A</code></div>
+        <div class="color-item"><span class="color-swatch swatch-danger"></span><strong>Error / Peligro</strong><code>#C74747</code></div>
+        <div class="color-item"><span class="color-swatch swatch-warning"></span><strong>Advertencia</strong><code>#E4AD35</code></div>
+      </div>
+    </section>
+
+    <section class="component-section" id="uso">
+      <div class="section-heading">
+        <span class="section-number">06</span>
+        <div><h2>Reutilización</h2><p>Ejemplo de clases comunes que pueden utilizarse en otras páginas.</p></div>
+      </div>
+      <div class="demo-panel usage-panel">
+        <p>Para crear un botón primario, agregue <code>class="btn btn-primary"</code>. Para mostrar una prioridad alta, use <code>class="badge badge-high"</code>. Las tarjetas reutilizan la clase <code>animal-card</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Patitas · Design System</strong></p>
+      <p>Actividad #5 | Unidad 3 | HTML5 y CSS3 puro</p>
+      <a href="#inicio">Volver al inicio ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
