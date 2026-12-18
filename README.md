@@ -96,21 +96,12 @@ Los colores se modifican una sola vez en el bloque `:root` de `style.css`. Las c
 3. Seleccione **Archivo > Abrir carpeta** y elija `Actividad_5_Design_System`.
 4. Abra `index.html`.
 5. Ejecute el archivo en un navegador. También puede utilizar la extensión Live Server si está instalada.
-6. Modifique `style.css` para cambiar la apariencia y `index.html` para agregar o editar componentes.
+6. Modifique `style.css` para cambiar la apariencia y `index.html` para agregar o editar component
 
-## 8. Control de versiones con Git y GitHub
-
-Los siguientes comandos corresponden al flujo solicitado por la actividad. Ejecútelos desde la terminal integrada de Visual Studio Code, dentro de la carpeta del repositorio.
-
-### A. Crear o cambiar a la rama de trabajo
-
-Si todavía no existe la rama:
 
 ```bash
 git switch -c feature/ui-kit
 ```
-
-Si ya existe:
 
 ```bash
 git switch feature/ui-kit
@@ -126,7 +117,6 @@ git push -u origin feature/ui-kit
 
 ### C. Fusionar feature/ui-kit hacia develop
 
-Primero publique la rama `develop` si aún no existe en el repositorio remoto. Luego:
 
 ```bash
 git switch develop
@@ -134,21 +124,3 @@ git pull origin develop
 git merge feature/ui-kit
 git push origin develop
 ```
-
-Si el repositorio utiliza Pull Requests, también puede abrir una solicitud en GitHub desde `feature/ui-kit` hacia `develop` y completar la fusión allí.
-
-> Importante: si ya tiene un repositorio Git configurado, no ejecute nuevamente `git init` ni `git remote add origin`. Antes de fusionar, revise que los cambios estén confirmados y que no existan conflictos.
-
-## 9. Verificación antes de entregar
-
-- [ ] Se visualiza correctamente `index.html` en el navegador.
-- [ ] Los tres botones muestran sus estados hover y focus.
-- [ ] Los campos input y select muestran el efecto al recibir foco.
-- [ ] Las tarjetas muestran información de animales.
-- [ ] Se distinguen las prioridades Alta, Media y Baja.
-- [ ] Las variables CSS están declaradas en `:root`.
-- [ ] El diseño se adapta a pantallas pequeñas.
-- [ ] Los archivos están publicados en `feature/ui-kit`.
-- [ ] Se realizó la fusión de `feature/ui-kit` hacia `develop`.
-
-**Nota:** La guía técnica y la rúbrica de Recursos de la Unidad 3 deben revisarse también, porque no fueron incluidas entre los archivos proporcionados.
